@@ -1,0 +1,14 @@
+C:\Users\Arda\Desktop\Final_Ödev\Kampüs Harcama Takip Sistemi\Kampüs Harcama Takip Sistemi\obj\Debug\net10.0\Kampüs Harcama Takip Sistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arda\Desktop\Final_Ödev\Kampüs Harcama Takip Sistemi\Kampüs Harcama Takip Sistemi\obj\Debug\net10.0\Kampüs Harcama Takip Sistemi.AssemblyInfoInputs.cache
+C:\Users\Arda\Desktop\Final_Ödev\Kampüs Harcama Takip Sistemi\Kampüs Harcama Takip Sistemi\obj\Debug\net10.0\Kampüs Harcama Takip Sistemi.AssemblyInfo.cs
+C:\Users\Arda\Desktop\Final_Ödev\Kampüs Harcama Takip Sistemi\Kampüs Harcama Takip Sistemi\obj\Debug\net10.0\Kampüs Harcama Takip Sistemi.csproj.CoreCompileInputs.cache
+C:\Users\Arda\Desktop\Final_Ödev\Kampüs Harcama Takip Sistemi\Kampüs Harcama Takip Sistemi\bin\Debug\net10.0\Kampüs Harcama Takip Sistemi.exe
+C:\Users\Arda\Desktop\Final_Ödev\Kampüs Harcama Takip Sistemi\Kampüs Harcama Takip Sistemi\bin\Debug\net10.0\Kampüs Harcama Takip Sistemi.deps.json
+C:\Users\Arda\Desktop\Final_Ödev\Kampüs Harcama Takip Sistemi\Kampüs Harcama Takip Sistemi\bin\Debug\net10.0\Kampüs Harcama Takip Sistemi.runtimeconfig.json
+C:\Users\Arda\Desktop\Final_Ödev\Kampüs Harcama Takip Sistemi\Kampüs Harcama Takip Sistemi\bin\Debug\net10.0\Kampüs Harcama Takip Sistemi.dll
+C:\Users\Arda\Desktop\Final_Ödev\Kampüs Harcama Takip Sistemi\Kampüs Harcama Takip Sistemi\bin\Debug\net10.0\Kampüs Harcama Takip Sistemi.pdb
+C:\Users\Arda\Desktop\Final_Ödev\Kampüs Harcama Takip Sistemi\Kampüs Harcama Takip Sistemi\obj\Debug\net10.0\Kampüs Harcama Takip Sistemi.dll
+C:\Users\Arda\Desktop\Final_Ödev\Kampüs Harcama Takip Sistemi\Kampüs Harcama Takip Sistemi\obj\Debug\net10.0\refint\Kampüs Harcama Takip Sistemi.dll
+C:\Users\Arda\Desktop\Final_Ödev\Kampüs Harcama Takip Sistemi\Kampüs Harcama Takip Sistemi\obj\Debug\net10.0\Kampüs Harcama Takip Sistemi.pdb
+C:\Users\Arda\Desktop\Final_Ödev\Kampüs Harcama Takip Sistemi\Kampüs Harcama Takip Sistemi\obj\Debug\net10.0\Kampüs Harcama Takip Sistemi.genruntimeconfig.cache
+C:\Users\Arda\Desktop\Final_Ödev\Kampüs Harcama Takip Sistemi\Kampüs Harcama Takip Sistemi\obj\Debug\net10.0\ref\Kampüs Harcama Takip Sistemi.dll
